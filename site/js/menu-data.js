@@ -25,9 +25,6 @@ const HERO_IMAGE = "";
 const UI_TEXT = {
   eyebrow:    { fr: "Coffee House", en: "Coffee House" },
   kicker:     { fr: "La carte du club", en: "The club menu" },
-  title1:     { fr: "Le vrai club,", en: "The real club," },
-  title2:     { fr: "comme avant.", en: "like before." },
-  heroLine:   { fr: "On vient pour le sport, on reste pour les visages.", en: "You come for the sport, you stay for the faces." },
   footerBig1: { fr: "Une deuxième maison.", en: "A second home." },
   footerBig2: { fr: "Un refuge.", en: "A refuge." },
   creedKicker:{ fr: "Le trèfle à quatre feuilles", en: "The four-leaf clover" },
@@ -61,8 +58,8 @@ const MENU = [
         name: { fr: "Le Breakfast Club", en: "The Breakfast Club" },
         nutri: { kcal: 808, prot: 35.0, gluc: 51.2, lip: 51.2, fib: 6.0 },
         desc: {
-          fr: "2 œufs à la coque, bacon de bœuf, gouta fraîche, roquette, tomates cerises, feta, fruit de saison, toasts de pain complet, confiture et miel.",
-          en: "2 soft-boiled eggs, beef bacon, fresh gouta cheese, rocket, cherry tomatoes, feta, seasonal fruit, wholegrain toast, jam and honey.",
+          fr: "2 œufs à la coque, poulet fumé, gouta fraîche, roquette, tomates cerises, feta, fruit de saison, toasts de pain complet, confiture et beurre.",
+          en: "2 soft-boiled eggs, smoked chicken, fresh gouta cheese, rocket, cherry tomatoes, feta, seasonal fruit, wholegrain toast, jam and butter.",
         },
         extra: { fr: "Extra : avocat +8 DT", en: "Extra: avocado +8 DT" },
         price: "32 DT",
@@ -71,8 +68,8 @@ const MENU = [
         name: { fr: "Le Savory Club", en: "The Savory Club" },
         nutri: { kcal: 715, prot: 33.5, gluc: 31.0, lip: 51.0, fib: 3.8 },
         desc: {
-          fr: "2 œufs à la coque, bacon de bœuf, gouta fraîche, roquette, tomates cerises, feta, toasts de pain complet, huile d'olive.",
-          en: "2 soft-boiled eggs, beef bacon, fresh gouta cheese, rocket, cherry tomatoes, feta, wholegrain toast, olive oil.",
+          fr: "2 œufs à la coque, bacon de bœuf, gouta fraîche, roquette, tomates cerises, feta, toasts de pain complet, un filet de miel et d'huile d'olive.",
+          en: "2 soft-boiled eggs, beef bacon, fresh gouta cheese, rocket, cherry tomatoes, feta, wholegrain toast, a drizzle of honey and olive oil.",
         },
         extra: { fr: "Extra : avocat +8 DT", en: "Extra: avocado +8 DT" },
         price: "25 DT",
@@ -81,8 +78,8 @@ const MENU = [
         name: { fr: "Granola Bowl", en: "Granola Bowl" },
         nutri: { kcal: 720, prot: 27.0, gluc: 67.0, lip: 37.0, fib: 9.5 },
         desc: {
-          fr: "Granola aux graines, fruits secs, yaourt grec, fruits de saison et peanut butter.",
-          en: "Seed granola, dried fruit, Greek yoghurt, seasonal fruit and peanut butter.",
+          fr: "Granola maison aux graines, fruits secs, yaourt grec, fruits de saison et peanut butter.",
+          en: "House-made seed granola, dried fruit, Greek yoghurt, seasonal fruit and peanut butter.",
         },
         extra: { fr: "", en: "" },
         price: "17 DT",
@@ -130,8 +127,8 @@ const MENU = [
         nutri: { kcal: 288, prot: 22.2, gluc: 21.8, lip: 10.7, fib: 8.4 },
         photo: "images/produits/chickpea-salad-bowl.webp",
         desc: {
-          fr: "Pois chiches, roquette, tomates cerises, poulet fumé, oignons pickles, sauce tahini-citron.",
-          en: "Chickpeas, rocket, cherry tomatoes, smoked chicken, pickled onion, tahini-lemon sauce.",
+          fr: "Pois chiches, roquette, tomates cerises, poulet fumé, oignons pickles, chips de pita croustillants, sauce tahini-citron.",
+          en: "Chickpeas, rocket, cherry tomatoes, smoked chicken, pickled onion, crispy pita chips, tahini-lemon sauce.",
         },
         extra: { fr: "", en: "" },
         price: "24 DT",
@@ -141,7 +138,7 @@ const MENU = [
   {
     id: "wraps",
     layout: "plates",
-    name: { fr: "Wraps & Snacking", en: "Wraps & Snacking" },
+    name: { fr: "Wraps & Salades", en: "Wraps & Salads" },
     note: { fr: "", en: "" },
     items: [
       {
@@ -177,11 +174,47 @@ const MENU = [
         nutri: { kcal: 551, prot: 25.5, gluc: 11.1, lip: 44.8, fib: 5.5 },
         photo: "images/produits/sardines-houmous-mediterranean.webp",
         desc: {
-          fr: "Sardines marinées, houmous, roquette, tomates cerises, huile d'olive et citron.",
-          en: "Marinated sardines, hummus, rocket, cherry tomatoes, olive oil and lemon.",
+          fr: "Sardines marinées, houmous, roquette, tomates cerises, huile d'olive et citron, avec deux tranches de pain complet toasté.",
+          en: "Marinated sardines, hummus, rocket, cherry tomatoes, olive oil and lemon, with two slices of toasted wholegrain bread.",
         },
         extra: { fr: "Mediterranean", en: "Mediterranean" },
         price: "25 DT",
+      },
+    ],
+  },
+  {
+    id: "snacking",
+    layout: "plates",
+    name: { fr: "Snacking", en: "Snacking" },
+    note: { fr: "", en: "" },
+    items: [
+      {
+        name: { fr: "Tuna Melt", en: "Tuna Melt" },
+        desc: {
+          fr: "Pain rustique de campagne, thon, mozzarella fondante, mayonnaise maison et roquette fraîche.",
+          en: "Rustic country bread, tuna, melted mozzarella, house mayonnaise and fresh rocket.",
+        },
+        extra: { fr: "", en: "" },
+        price: "",
+      },
+      {
+        name: { fr: "Chicken Sando", en: "Chicken Sando" },
+        desc: {
+          fr: "Pain rustique de campagne, aïoli, gruyère, roquette et poulet fumé.",
+          en: "Rustic country bread, aioli, gruyère, rocket and smoked chicken.",
+        },
+        extra: { fr: "", en: "" },
+        price: "",
+      },
+      {
+        name: { fr: "Tortilla Espagnole", en: "Spanish Tortilla" },
+        photo: "images/produits/pincho-de-tortilla-feta.webp",
+        desc: {
+          fr: "Pommes de terre, oignons caramélisés, œufs et feta, servie avec une sauce aïoli.",
+          en: "Potatoes, caramelised onions, eggs and feta, served with aioli.",
+        },
+        extra: { fr: "", en: "" },
+        price: "",
       },
     ],
   },
@@ -201,10 +234,11 @@ const MENU = [
         price: "10 DT",
       },
       {
-        name: { fr: "Carrot Cake Artisanal", en: "Artisan Carrot Cake" },
+        name: { fr: "Carrot Cake Sans Gluten", en: "Gluten-Free Carrot Cake" },
+        photo: "images/produits/carrot-cake-artisanal.webp",
         desc: {
-          fr: "Carotte, noix, épices douces et glaçage cream cheese.",
-          en: "Carrot, walnuts, warm spices and cream cheese frosting.",
+          fr: "Carottes, noix, cannelle, glaçage crémeux au fromage blanc et au miel.",
+          en: "Carrots, walnuts, cinnamon, creamy fromage blanc and honey frosting.",
         },
         extra: { fr: "", en: "" },
         price: "13 DT",
@@ -212,8 +246,8 @@ const MENU = [
       {
         name: { fr: "Fondant au Chocolat", en: "Chocolate Fondant" },
         desc: {
-          fr: "Chocolat, pur beurre et sucre de canne.",
-          en: "Chocolate, pure butter and cane sugar.",
+          fr: "Chocolat noir intense 70 %, pur beurre et sucre de canne biologique.",
+          en: "Intense 70% dark chocolate, pure butter and organic cane sugar.",
         },
         extra: { fr: "", en: "" },
         price: "14 DT",
@@ -221,11 +255,20 @@ const MENU = [
       {
         name: { fr: "Mousse au Chocolat Protéinée", en: "Protein Chocolate Mousse" },
         desc: {
-          fr: "Chocolat riche en protéines, texture légère.",
-          en: "Protein-rich chocolate, light texture.",
+          fr: "Chocolat intense 70 %, sans sucre ajouté.",
+          en: "Intense 70% chocolate, no added sugar.",
         },
         extra: { fr: "", en: "" },
         price: "12 DT",
+      },
+      {
+        name: { fr: "Basque Cheesecake", en: "Basque Cheesecake" },
+        desc: {
+          fr: "Fromage frais, vanille et zeste de citron, accompagné d'un coulis de fraises maison.",
+          en: "Fresh cheese, vanilla and lemon zest, with a house-made strawberry coulis.",
+        },
+        extra: { fr: "Nouveau", en: "New" },
+        price: "",
       },
     ],
   },
@@ -246,14 +289,14 @@ const MENU = [
           { name: { fr: "Capucin", en: "Capucin" }, photo: false, desc: { fr: "", en: "" }, extra: { fr: "", en: "" }, price: "7 DT" },
           { name: { fr: "Americano", en: "Americano" }, photo: false, desc: { fr: "", en: "" }, extra: { fr: "", en: "" }, price: "6 / 8 DT" },
           { name: { fr: "Latte", en: "Latte" }, desc: { fr: "", en: "" }, extra: { fr: "", en: "" }, price: "8 / 10 DT" },
-          { name: { fr: "Vanilla Latte", en: "Vanilla Latte" }, photo: false, desc: { fr: "", en: "" }, extra: { fr: "", en: "" }, price: "12 / 14 DT" },
+          { name: { fr: "Vanilla Latte", en: "Vanilla Latte" }, photo: false, desc: { fr: "Préparé avec notre sirop maison infusé à la gousse de vanille.", en: "Made with our house syrup infused with real vanilla pods." }, extra: { fr: "", en: "" }, price: "12 / 14 DT" },
           { name: { fr: "Cappuccino", en: "Cappuccino" }, photo: false, desc: { fr: "", en: "" }, extra: { fr: "", en: "" }, price: "8 / 10 DT" },
           { name: { fr: "Flat White", en: "Flat White" }, photo: false, desc: { fr: "", en: "" }, extra: { fr: "", en: "" }, price: "8 / 10 DT" },
           { name: { fr: "Milk Chocolate", en: "Milk Chocolate" }, photo: false, desc: { fr: "", en: "" }, extra: { fr: "", en: "" }, price: "8 DT" },
           { name: { fr: "Matcha Latte", en: "Matcha Latte" }, photo: false, desc: { fr: "", en: "" }, extra: { fr: "", en: "" }, price: "14 / 15 DT" },
-          { name: { fr: "Vanilla Matcha Latte", en: "Vanilla Matcha Latte" }, photo: false, desc: { fr: "", en: "" }, extra: { fr: "", en: "" }, price: "16 / 18 DT" },
-          { name: { fr: "Iced Mango Matcha", en: "Iced Mango Matcha" }, photo: "images/produits/matcha-glace-mangue.webp", desc: { fr: "", en: "" }, extra: { fr: "", en: "" }, price: "20 DT" },
-          { name: { fr: "Iced Raspberry Matcha", en: "Iced Raspberry Matcha" }, desc: { fr: "", en: "" }, extra: { fr: "", en: "" }, price: "22 DT" },
+          { name: { fr: "Vanilla Matcha Latte", en: "Vanilla Matcha Latte" }, photo: false, desc: { fr: "Préparé avec notre sirop maison infusé à la gousse de vanille.", en: "Made with our house syrup infused with real vanilla pods." }, extra: { fr: "", en: "" }, price: "16 / 18 DT" },
+          { name: { fr: "Honey Matcha", en: "Honey Matcha" }, photo: "images/produits/matcha-glace-vanille.webp", desc: { fr: "", en: "" }, extra: { fr: "", en: "" }, price: "" },
+          { name: { fr: "Strawberry Matcha", en: "Strawberry Matcha" }, photo: "images/produits/matcha-glace-fraise.webp", desc: { fr: "", en: "" }, extra: { fr: "", en: "" }, price: "16 DT" },
         ],
       },
       {
@@ -262,7 +305,7 @@ const MENU = [
         items: [
           { name: { fr: "Jus de Grenade", en: "Pomegranate Juice" }, photo: false, desc: { fr: "Jus frais de grenade pressée.", en: "Freshly pressed pomegranate juice." }, extra: { fr: "", en: "" }, price: "12 DT" },
           { name: { fr: "Jus d'Orange", en: "Orange Juice" }, photo: false, desc: { fr: "Jus d'orange fraîchement pressé.", en: "Freshly squeezed orange juice." }, extra: { fr: "", en: "" }, price: "8 DT" },
-          { name: { fr: "Bissap", en: "Bissap" }, photo: false, desc: { fr: "Infusion maison de fleurs d'hibiscus.", en: "House hibiscus flower infusion." }, extra: { fr: "", en: "" }, price: "12 DT" },
+          { name: { fr: "Bissap", en: "Bissap" }, photo: false, desc: { fr: "Infusion maison de fleurs d'hibiscus, ananas, cannelle et menthe fraîche.", en: "House hibiscus flower infusion with pineapple, cinnamon and fresh mint." }, extra: { fr: "", en: "" }, price: "12 DT" },
           { name: { fr: "Chai Latte", en: "Chai Latte" }, photo: false, desc: { fr: "Thé noir infusé aux épices & lait.", en: "Spiced black tea & milk." }, extra: { fr: "", en: "" }, price: "14 DT" },
         ],
       },
