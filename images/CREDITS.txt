@@ -4,10 +4,12 @@ Photos du club (fiches de production, étiquettes retirées, recadrées) :
   chickpea-salad-bowl.webp
   dragon-eyes-rice.webp
   granola-bowl.webp
+  basque-cheesecake.webp
   le-breakfast-club.webp
   le-savory-club.webp
   recovery-bowl.webp
   salade-classique.webp
+  tuna-melt.webp
   sardines-houmous-mediterranean.webp
   sweet-mediterranean-bowl.webp
 
@@ -46,6 +48,4 @@ Photos provisoires Unsplash (licence libre, usage commercial autorisé), à remp
   whipped-honey-latte.webp  —  ld05  —  https://unsplash.com/photos/1677700802019-fb965c32a94d
   wrap-jambon.webp  —  larrylam  —  https://unsplash.com/photos/a-plate-with-a-burrito-and-salad-on-it-qYtfN2109Wg
   wrap-thon.webp  —  grissphoto  —  https://unsplash.com/photos/white-and-brown-food-on-white-ceramic-plate-Spp1G283dow
-  tuna-melt.webp  —  edwardng1503  —  https://unsplash.com/photos/a-grilled-sandwich-on-a-plate-on-a-table-Ma_tUpJHb2M
   chicken-sando.webp  —  nimanaseri  —  https://unsplash.com/photos/a-cut-in-half-sandwich-sitting-on-top-of-a-white-plate-6UjpUPobTUA
-  basque-cheesecake.webp  —  hyue  —  https://unsplash.com/photos/a-cheesecake-on-a-wooden-cutting-board-with-a-knife-Qv86wgHErmc
