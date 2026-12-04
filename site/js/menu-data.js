@@ -14,6 +14,7 @@
      (muette, courte, moins de 5 Mo) ; elle joue en boucle à la place de la
      photo, qui reste l'image d'attente.
    - SANS PHOTO : photo: false (une simple ligne nom + prix).
+   - PHOTO À VENIR : photo: "soon" (cadre avec « Coming soon »).
    - "layout": "plates" (grande photo au-dessus du texte).
    - NUTRITION : nutri: { kcal, prot, gluc, lip, fib } (grammes, par portion),
      d'après les fiches nutritionnelles. Sans "nutri", rien ne s'affiche.
@@ -45,6 +46,7 @@ const UI_TEXT = {
   nutriNote:  { fr: "Valeurs estimées par portion", en: "Estimated values per serving" },
   themeBordeaux:{ fr: "Bordeaux", en: "Burgundy" },
   themeBeige: { fr: "Beige", en: "Beige" },
+  soon:       { fr: "Coming soon", en: "Coming soon" },
 };
 
 const MENU = [
@@ -76,6 +78,7 @@ const MENU = [
       },
       {
         name: { fr: "Granola Bowl", en: "Granola Bowl" },
+        photo: "soon",
         nutri: { kcal: 720, prot: 27.0, gluc: 67.0, lip: 37.0, fib: 9.5 },
         desc: {
           fr: "Granola maison aux graines, fruits secs, yaourt grec, fruits de saison et peanut butter.",
@@ -94,6 +97,7 @@ const MENU = [
     items: [
       {
         name: { fr: "Sweet Mediterranean Bowl", en: "Sweet Mediterranean Bowl" },
+        photo: "soon",
         nutri: { kcal: 558, prot: 17.1, gluc: 46.2, lip: 33.7, fib: 11.1 },
         desc: {
           fr: "Patate douce rôtie aux épices, roquette, houmous, feta, grenade et sauce tahini-citron.",
@@ -104,6 +108,7 @@ const MENU = [
       },
       {
         name: { fr: "Recovery Bowl", en: "Recovery Bowl" },
+        photo: "soon",
         nutri: { kcal: 468, prot: 34.8, gluc: 50.2, lip: 12.8, fib: 8.1 },
         desc: {
           fr: "Poulet basse température, kimchi de salade romaine, couscous complet, tomates cerises, concombre, oignon, vinaigrette maison.",
@@ -114,6 +119,7 @@ const MENU = [
       },
       {
         name: { fr: "Dragon Eyes Rice", en: "Dragon Eyes Rice" },
+        photo: "soon",
         nutri: { kcal: 540, prot: 15.0, gluc: 62.7, lip: 28.0, fib: 8.0 },
         desc: {
           fr: "Deux œufs mollets marinés Mayak, riz vinaigré, salade de concombre Sunomono, oignon et sésame.",

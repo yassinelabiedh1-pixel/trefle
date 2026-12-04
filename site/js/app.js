@@ -122,6 +122,9 @@
 
   function photoHTML(item) {
     if (item.photo === false) return "";   // produit sans photo (photo: false)
+    if (item.photo === "soon") {           // photo à venir (photo: "soon")
+      return '<div class="dish-photo soon">' + CLOVER + '<span class="soon-label">' + UI_TEXT.soon[lang] + "</span></div>";
+    }
     let src, attrs;
     if (item.photo) {
       src = item.photo;

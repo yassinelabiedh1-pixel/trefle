@@ -437,6 +437,17 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   color: var(--photo-clover);
 }
 
+/* photo à venir : le trèfle et « Coming soon » */
+.dish-photo.soon { flex-direction: column; gap: 0.9rem; }
+.dish-photo.soon > svg { position: static; width: 22%; }
+.soon-label {
+  font-size: 0.68rem;
+  letter-spacing: 0.3em;
+  text-indent: 0.3em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
 .dish-photo img {
   position: relative;
   z-index: 1;
