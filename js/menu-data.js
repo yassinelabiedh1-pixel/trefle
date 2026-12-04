@@ -189,7 +189,8 @@ const MENU = [
     note: { fr: "", en: "" },
     items: [
       {
-        name: { fr: "Tuna Melt", en: "Tuna Melt" },
+        name: { fr: "Tuna Club Sando", en: "Tuna Club Sando" },
+        photo: "images/produits/tuna-melt.webp",
         desc: {
           fr: "Pain rustique de campagne, thon, mozzarella fondante, mayonnaise maison et roquette fraîche.",
           en: "Rustic country bread, tuna, melted mozzarella, house mayonnaise and fresh rocket.",
@@ -198,7 +199,8 @@ const MENU = [
         price: "15 DT",
       },
       {
-        name: { fr: "Chicken Sando", en: "Chicken Sando" },
+        name: { fr: "Chicken Club Sando", en: "Chicken Club Sando" },
+        photo: "images/produits/chicken-sando.webp",
         desc: {
           fr: "Pain rustique de campagne, aïoli, gruyère, roquette et poulet fumé.",
           en: "Rustic country bread, aioli, gruyère, rocket and smoked chicken.",
