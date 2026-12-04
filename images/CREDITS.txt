@@ -10,6 +10,7 @@ Photos du club (fiches de production, étiquettes retirées, recadrées) :
   recovery-bowl.webp
   salade-classique.webp
   tuna-melt.webp
+  wrap-jambon.webp
   sardines-houmous-mediterranean.webp
   sweet-mediterranean-bowl.webp
 
@@ -46,6 +47,5 @@ Photos provisoires Unsplash (licence libre, usage commercial autorisé), à remp
   vanilla-latte.webp  —  storybyphil  —  https://unsplash.com/photos/1559001724-fbad036dbc9e
   vanilla-matcha-latte.webp  —  ninjason  —  https://unsplash.com/photos/1515823064-d6e0c04616a7
   whipped-honey-latte.webp  —  ld05  —  https://unsplash.com/photos/1677700802019-fb965c32a94d
-  wrap-jambon.webp  —  larrylam  —  https://unsplash.com/photos/a-plate-with-a-burrito-and-salad-on-it-qYtfN2109Wg
   wrap-thon.webp  —  grissphoto  —  https://unsplash.com/photos/white-and-brown-food-on-white-ceramic-plate-Spp1G283dow
   chicken-sando.webp  —  nimanaseri  —  https://unsplash.com/photos/a-cut-in-half-sandwich-sitting-on-top-of-a-white-plate-6UjpUPobTUA
