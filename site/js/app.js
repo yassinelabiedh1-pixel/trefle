@@ -15,9 +15,13 @@
   function store(k, v) {
     try { return v === undefined ? localStorage.getItem(k) : localStorage.setItem(k, v); } catch (e) { return null; }
   }
-  let lang = store("tf-lang") || "fr";
+  // ?lang=en, ?theme=beige, ?print (toutes les photos chargées d'emblée, pour le PDF)
+  const params = new URLSearchParams(location.search);
+  const PRINT = params.has("print");
+  let lang = params.get("lang") || store("tf-lang") || "fr";
+  if (lang !== "fr" && lang !== "en") lang = "fr";
   const THEMES = ["bordeaux", "beige"];
-  let theme = store("tf-theme-ch");
+  let theme = params.get("theme") || store("tf-theme-ch");
   if (THEMES.indexOf(theme) < 0) theme = document.documentElement.dataset.theme || "bordeaux";
 
   // à augmenter quand des photos sont remplacées sous le même nom (vide le cache des téléphones)
@@ -138,7 +142,7 @@
     return (
       '<div class="dish-photo">' +
       CLOVER +
-      '<img src="' + src + IMG_V + '" alt="' + item.name[lang] + '" loading="lazy"' + attrs +
+      '<img src="' + src + IMG_V + '" alt="' + item.name[lang] + '" loading="' + (PRINT ? "eager" : "lazy") + '"' + attrs +
       ' onload="window.__tfImgLoaded(this)" onerror="window.__tfImgFallback(this)" />' +
       video +
       '<span class="stamp">' + CLOVER + "</span>" +
