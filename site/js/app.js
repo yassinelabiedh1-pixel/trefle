@@ -21,7 +21,7 @@
   if (THEMES.indexOf(theme) < 0) theme = document.documentElement.dataset.theme || "bordeaux";
 
   // à augmenter quand des photos sont remplacées sous le même nom (vide le cache des téléphones)
-  const IMG_V = "?v=4";
+  const IMG_V = "?v=5";
   const PHOTO_EXTS = ["webp", "jpg", "jpeg", "png"];
   const CLOVER = '<svg viewBox="0 0 1120.4 1118.89" aria-hidden="true"><use href="#clover"/></svg>';
 
